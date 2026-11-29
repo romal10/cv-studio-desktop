@@ -4,6 +4,14 @@
 
 Public download pages for the **CV Studio** apps for Windows, Mac (Apple chip and Intel), iPhone, iPad and Android. The app source code is **private**; this repository only hosts the download pages, the licence of those pages and the release files.
 
+<!-- online:start -->
+## Online version
+
+**Open the app: https://romal10.github.io/cv-studio-desktop/go/**
+
+This address is permanent. The service's own address changes after a restart; the *Open the app* button always leads to the current one. The old website cv-studio-pro.com is no longer used.
+
+<!-- online:end -->
 | App | Download page |
 |---|---|
 | CV Studio: Lebenslauf, Bewerbungen und Karriere | [romal10.github.io/cv-studio-desktop/apps/cv-studio/](https://romal10.github.io/cv-studio-desktop/apps/cv-studio/) |

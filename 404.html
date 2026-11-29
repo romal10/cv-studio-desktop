@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex"><title>CV Studio</title></head>
+<body style="font-family:system-ui,sans-serif;padding:24px">
+<p><a id="l" href="/cv-studio-desktop/">CV Studio</a></p>
+<script>
+// Permanent links of the form /cv-studio-desktop/app/<path> are handed to the "go" page, which knows the current address.
+var m=location.pathname.match(/^\/cv-studio-desktop\/app(\/.*)?$/);
+if(m){var to=(m[1]||'/')+location.search+location.hash;location.replace('/cv-studio-desktop/go/#to='+encodeURIComponent(to))}
+</script>
+</body></html>
