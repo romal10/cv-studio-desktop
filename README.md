@@ -11,6 +11,8 @@ Public download pages for the **CV Studio** apps for Windows, Mac (Apple chip an
 
 **Courses & career guides (no login): https://romal10.github.io/cv-studio-desktop/academy/**
 
+**Admin: https://romal10.github.io/cv-studio-desktop/#admin** (sign-in required)
+
 This address is permanent. The service's own address changes after a restart; the *Open the app* button always leads to the current one. The old website cv-studio-pro.com is no longer used.
 
 <!-- online:end -->
