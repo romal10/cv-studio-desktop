@@ -7,7 +7,9 @@ Public download pages for the **CV Studio** apps for Windows, Mac (Apple chip an
 <!-- online:start -->
 ## Online version
 
-**Open the app: https://romal10.github.io/cv-studio-desktop/go/**
+**Open the app: https://romal10.github.io/cv-studio-desktop/go/** ([log in](https://romal10.github.io/cv-studio-desktop/go/#to=/auth))
+
+**Courses & career guides (no login): https://romal10.github.io/cv-studio-desktop/academy/**
 
 This address is permanent. The service's own address changes after a restart; the *Open the app* button always leads to the current one. The old website cv-studio-pro.com is no longer used.
 
