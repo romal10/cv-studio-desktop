@@ -30,7 +30,7 @@ This address is permanent. The service's own address changes after a restart; th
 | Steuer-Assistant | [romal10.github.io/steuer-assistant-download](https://romal10.github.io/steuer-assistant-download/) |
 
 ## Files
-Each app has its own release, tagged `<app>-v<version>` (for example `rabta-v0.2.0`), with a Windows installer, a Mac DMG for Apple Silicon, a Mac DMG for Intel and `SHA256SUMS.txt`. Check your download against the checksums on the release page.
+Each app has its own release, tagged `<app>-v<version>` (for example `rabta-v0.2.20`), with a Windows installer, a Mac DMG for Apple Silicon, a Mac DMG for Intel and `SHA256SUMS.txt`. Check your download against the checksums on the release page.
 
 ## First launch: the builds are not signed yet
 - **Mac (macOS 15 and newer):** open the app once, click *Done* on the warning, then System Settings → Privacy & Security → *Open Anyway*. Shortcut: `xattr -dr com.apple.quarantine "/Applications/<App>.app"`
